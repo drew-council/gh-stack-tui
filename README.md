@@ -58,7 +58,7 @@ The TUI shows the stack containing the checked out branch and follows you when y
 
 Stack operations run `gh stack` against the checked out stack. When you are viewing a different stack, press `c` on one of its branches first.
 
-`ghst` reads gh-stack's files with gh-stack's own code, from the release in `go.mod`, now v0.2.1. Install a matching `gh stack`; a different release may store stacks differently. At startup `ghst` runs `gh stack --version` and warns above the stack when the major or minor version differs, or when `gh` or `gh stack` is missing.
+`ghst` reads gh-stack's files with gh-stack's own code, from the release in `go.mod`, now v0.3.0. Install a matching `gh stack`; a different release may store stacks differently. At startup `ghst` runs `gh stack --version` and warns above the stack when the major or minor version differs, or when `gh` or `gh stack` is missing.
 
 ### Reading the stack
 

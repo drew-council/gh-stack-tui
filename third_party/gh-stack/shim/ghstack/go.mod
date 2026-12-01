@@ -4,6 +4,6 @@ module github.com/github/gh-stack/shim/ghstack
 
 go 1.27.1
 
-require github.com/github/gh-stack v0.2.1
+require github.com/github/gh-stack v0.3.0
 
 require golang.org/x/sys v0.47.0 // indirect

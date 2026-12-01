@@ -1,5 +1,5 @@
-github.com/github/gh-stack v0.2.1 h1:9hKmU65ZESYEeqvnqvcIgWdNPmeq/XgUNu446IPAA+s=
-github.com/github/gh-stack v0.2.1/go.mod h1:KXVVppSoMaunWradXzWJwIRYHiDRaghklFbK0ldakB0=
+github.com/github/gh-stack v0.3.0 h1:MY4RrgFUmoCjYUy/Cxjv/PqAZ6WYWNdDuJZaVBg2zUM=
+github.com/github/gh-stack v0.3.0/go.mod h1:T5TU49faEkjNvwf1e+JfenGwGTXdSO1i2HGCh1A/lU0=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
